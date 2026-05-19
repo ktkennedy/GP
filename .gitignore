@@ -1,0 +1,85 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Emacs backups
+*~
+
+# Pycharm IDE directory
+.idea
+
+# IPython Notebooks
+.ipynb_checkpoints
+*.ipynb
+# 단, study/ 의 학습용 실습 노트북은 직접 작성한 것이므로 추적한다
+!study/exercises/*.ipynb
+
+# VSCode
+.vscode
+
+# OSX
+.DS_Store
+
+# mypy artifacts
+.mypy_cache
+
+# TensorFlow logs
+events.out.tfevents.*
+
+# pyenv
+.python-version
